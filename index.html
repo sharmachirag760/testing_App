@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Todo List</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="index.js" defer></script>
+</head>
+<body>
+
+  <div class="container">
+  <h1>TODO LIST</h1>
+
+  <div class="top-bar">
+    <input type="text" id="search" placeholder="Search note..." />
+    <select id="filter">
+      <option value="all">ALL</option>
+      <option value="completed">COMPLETED</option>
+      <option value="pending">PENDING</option>
+    </select>
+    <button id="themeToggle">☀️</button>
+  </div>
+
+  <ul id="taskList"></ul>
+
+  <div class="empty-state" id="emptyState">
+    <img id="emptyImg" src="dark1.png">
+  
+  </div>
+</div>
+
+<button class="add-btn" id="addBtn">+</button>
+
+<div class="modal hidden" id="taskModal">
+  <div class="modal-box">
+    <h2>NEW NOTE</h2>
+    <input type="text" id="newTaskInput" placeholder="New note..." />
+    <div class="modal-actions">
+      <button class="cancel" id="cancelBtn">CANCEL</button>
+      <button class="apply" id="applyBtn">APPLY</button>
+    </div>
+  </div>
+</div>
+</body>
+</html>
